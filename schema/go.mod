@@ -1,6 +1,6 @@
 module github.com/SENERGY-Platform/mgw-modfile-lib/schema
 
-go 1.22.0
+go 1.27
 
 require (
 	github.com/SENERGY-Platform/mgw-modfile-lib v0.0.0-00010101000000-000000000000
@@ -8,7 +8,7 @@ require (
 )
 
 require (
-	code.cloudfoundry.org/bytefmt v0.31.0 // indirect
+	code.cloudfoundry.org/bytefmt v0.100.0 // indirect
 	github.com/bahlo/generic-list-go v0.2.0 // indirect
 	github.com/buger/jsonparser v1.1.1 // indirect
 	github.com/mailru/easyjson v0.7.7 // indirect
